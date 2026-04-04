@@ -1,4 +1,5 @@
 library(jsonlite)
+library(rstatix)
 library(dplyr)
 library(stringr)
 
@@ -279,3 +280,7 @@ cat("  - review_ratio -> logit(review_ratio)\n")
 cat("  - price        -> log(price)          [paid games only]\n")
 cat("  - avg_playtime -> log(avg_playtime)   [non-zero only]\n")
 cat("  - metacritic_score: no transform      [bounded 0-100]\n")
+
+
+
+
